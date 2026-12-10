@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><meta name="description" content="Danet Lacase Nail Studio · Manicura y pedicura certificada en Louisville, Kentucky. Agenda tu cita, mira mis trabajos y conoce mis servicios."><meta property="og:type" content="website"><meta property="og:title" content="Danet Lacase · Nail Studio"><meta property="og:description" content="Manicura y pedicura certificada en Louisville, Kentucky. Agenda tu cita y mira mis trabajos."><meta property="og:image" content="https://novanails-lyart.vercel.app/img/danet.jpg"><meta property="og:url" content="https://novanails-lyart.vercel.app/"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="img/danet.jpg"><title>Danet Lacase Nail Studio</title></head><body>
 <title>Danet Lacase Nail Studio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -236,6 +236,37 @@ body{padding-bottom:110px!important}
 .vac h3{font-family:var(--display);font-size:24px;color:var(--gold-soft);margin:0 0 6px}
 .vac p{margin:0;font-size:15px;color:var(--text)}
 .vac p+p{margin-top:6px;color:var(--gold-soft)}
+/* Computadora: la página aprovecha la pantalla ancha */
+@media (min-width:900px){
+  .wrap{max-width:1120px}
+  .hero{padding:72px 0 36px}
+  .nail-banner{height:300px}
+  .nail-banner .track{background-size:1500px 300px}
+  .hero .ring{width:168px;height:168px}
+  .hero h1{font-size:68px}
+  .hero .studio{font-size:30px}
+  .trust,.peek,.vac{max-width:680px;margin-left:auto;margin-right:auto}
+  nav.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+  nav.links .group-label{grid-column:1/-1}
+  .view-head h2{font-size:36px}
+  .lead{font-size:24px}
+  .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+  .dgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .review.big{grid-column:1/-1}
+  section[data-view="certificados"] .stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+  section[data-view="manos"] .stack,section[data-view="pies"] .stack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  section[data-view="manos"] .stack>.btn,section[data-view="pies"] .stack>.btn{grid-column:1/-1;max-width:520px;justify-self:center}
+  section[data-view="procesos"] .card:has(.mvideo){display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:10px 28px;align-items:start}
+  section[data-view="procesos"] .card:has(.mvideo) h3{grid-column:1/-1}
+  section[data-view="procesos"] .card:has(.mvideo) p{margin:0!important;font-size:17px}
+  section[data-view="historia"],section[data-view="citas"],section[data-view="caballeros"],section[data-view="cuidados-manicura"],section[data-view="cuidados-pedicura"],section[data-view="preguntas"],section[data-view="politicas"],section[data-view="pagos"],section[data-view="catalogo"],section[data-view="redes"]{max-width:780px;margin-left:auto;margin-right:auto}
+  footer{font-size:13px}
+}
+@media (min-width:1200px){
+  .grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
 </style>
 
 <div class="ribbons" aria-hidden="true">
