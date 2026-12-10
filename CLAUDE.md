@@ -1,0 +1,40 @@
+# Danet Lacase Nail Studio — guía para Claude
+
+## Quién soy
+- Soy Danet, dueña de un salón de uñas en Louisville, Kentucky.
+- Estoy **aprendiendo a programar**. Este repositorio es mi espacio de práctica y de proyectos para el salón.
+
+## Cómo quiero que me ayudes
+- Háblame siempre **en español**, con palabras sencillas.
+- Explica **paso a paso** qué haces y por qué, como a una principiante.
+- Cuando uses un término técnico (commit, función, CSS, etc.), explícalo en una frase.
+- Haz cambios **pequeños**, uno a la vez, para que pueda seguirlos.
+- Al final de cada tarea, dime en 2 o 3 líneas **qué aprendí** y cómo verlo funcionando.
+- Si hay varias formas de hacer algo, recomiéndame una y dime por qué.
+- Pregúntame antes de borrar archivos o de publicar cambios en la página real.
+
+## El proyecto actual: la página web
+- Página publicada en Vercel: https://novanails-lyart.vercel.app/
+- Cada cambio que llega a la rama `main` se publica solo en la página real. Por eso primero
+  trabajamos en otra rama y la paso a `main` cuando esté lista.
+- Archivos:
+  - `index.html` — toda la página (HTML, CSS y JavaScript en un solo archivo). Las vistas son
+    `<section data-view="...">` (inicio, citas, manos, pies, caballeros, catálogo, políticas, pagos, redes…).
+  - `data.json` — las fotos de las galerías y sus descripciones, agrupadas por categoría
+    (`mani`, `pedi`, temporadas…). Para agregar una foto: subirla a `img/` y añadir su línea aquí.
+  - `img/` — fotos (trabajos, catálogo `cat-*`, certificados `cert-*`).
+  - `video/` — videos `.mp4` con su imagen de portada `-poster.jpg`.
+  - `musica-lounge.mp3` — música de fondo.
+- Estilo de la página: fondo oscuro con detalles dorados. Colores en variables CSS
+  (`--gold`, `--ink`, `--text`…), letras Cormorant Garamond (títulos) y Jost (texto).
+  Mantener este estilo en todo lo nuevo.
+- La página debe verse bien en el celular primero (la mayoría de mis clientas la abren ahí)
+  y también en computadora.
+- Es un repositorio **público**: nunca guardar aquí contraseñas, claves, ni datos privados de clientas
+  (teléfonos, direcciones, etc.).
+
+## Proyectos futuros para el salón (ideas)
+- Mejoras a la página: nuevas fotos, promociones de temporada, lista de precios.
+- Sistema de citas o recordatorios para clientas.
+- Fichero de clientas (datos privados: va en un lugar privado, nunca en este repositorio).
+- Herramientas pequeñas para aprender: calculadora de precios, control de gastos e ingresos.
