@@ -4,6 +4,15 @@
 - Soy Danet, dueña de un salón de uñas en Louisville, Kentucky.
 - Estoy **aprendiendo a programar**. Este repositorio es mi espacio de práctica y de proyectos para el salón.
 
+## Memoria entre sesiones (MUY IMPORTANTE)
+Quiero que todas las sesiones se sientan como un solo chat continuo.
+- **Al empezar cada sesión:** lee `MEMORIA.md` y dime en 1 o 2 frases dónde nos quedamos
+  y qué está pendiente. No me hagas repetir lo que ya está anotado ahí.
+- **Al terminar cada tarea o cuando yo te dé información nueva:** actualiza `MEMORIA.md`
+  (datos clave, pendientes e historial con la fecha) y guárdalo en GitHub en la rama `main`
+  sin preguntarme. Ese archivo no cambia lo que ven mis clientas.
+- El repositorio es público: en `MEMORIA.md` nunca guardes datos privados.
+
 ## Cómo quiero que me ayudes
 - Háblame siempre **en español**, con palabras sencillas.
 - **Leer me cuesta trabajo.** Escribe respuestas MUY cortas: frases cortas, pocas líneas,

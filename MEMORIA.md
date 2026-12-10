@@ -1,0 +1,36 @@
+# Memoria de trabajo con Claude
+
+Este archivo es la memoria compartida entre sesiones. Claude lo lee al empezar y lo actualiza al terminar.
+Lo más nuevo va arriba en cada sección.
+
+⚠️ Este repositorio es PÚBLICO. Aquí solo va información del negocio que ya es pública.
+Nada de teléfonos de clientas, correos, contraseñas ni datos de pago.
+
+## Datos clave
+- Página web real: https://novanails-lyart.vercel.app/ (se publica sola desde la rama `main` en Vercel).
+- Enlace corto en redes sociales: https://bit.ly/danetlacase
+  - Problema: al tocarlo desde las redes pasa por páginas intermedias antes de llegar.
+  - Recomendación dada: poner en las redes el enlace directo de Vercel en lugar del de Bitly.
+- Copia vieja de la página en Claude (NO recibe cambios): https://claude.ai/artifact/VAd2EvKJ3Z4vGKdVuADhq3
+- Otras cosas que Danet tiene en Claude (artefactos): "Mis biles del mes", "Clientas de Danet",
+  "Fichero de clientas", "Nova Nails SMS Terms and Privacy Policy", "Tarjeta Flores Bonitas",
+  "3 cuidados para tus pies", "Borrador página Danet Lacase Nail Studio".
+
+## Pendiente
+- [ ] Danet: revisar a dónde lleva bit.ly/danetlacase (¿a Vercel o a la copia vieja de claude.ai?).
+- [ ] Danet: cambiar el enlace en Instagram, Facebook, TikTok y WhatsApp Business por el de Vercel.
+- [ ] Danet: confirmar si le gusta cómo quedó la franja de "Agenda tu cita".
+- [ ] Idea: en celular, el botón redondo de música tapa un poquito el botón "Lista de espera" al abrir la página.
+- Ideas futuras: lista de precios, promociones de temporada, recordatorios de citas, control de gastos.
+
+## Historial (lo más nuevo arriba)
+### 2026-12-10
+- Se creó `CLAUDE.md` con las preferencias de Danet y la guía del proyecto.
+- Se anotó que la página debe verse bien en computadora y en celular (antes en computadora se veía angosta, en el medio).
+  Se revisó con capturas: ya ocupa toda la pantalla en computadora.
+- Danet pidió respuestas cortas y fáciles de escuchar (leer le cuesta trabajo). No se pudo mandar audio:
+  esta sesión no tiene acceso a un servicio de voz. Se le explicó cómo usar la lectura en voz alta del celular.
+- El botón flotante "Agenda tu cita" ahora es una franja fija abajo con fondo propio, que no tapa otros botones,
+  y se esconde cuando ya se ve otro botón de agendar. Publicado en la página real.
+- Se le explicó cómo cambiar el enlace en Instagram, Facebook, TikTok y WhatsApp Business.
+- Se creó este archivo `MEMORIA.md` para no perder el hilo entre sesiones.
