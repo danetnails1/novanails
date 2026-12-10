@@ -21,6 +21,12 @@ Nada de teléfonos de clientas, correos, contraseñas ni datos de pago.
 - Ideas futuras: lista de precios, promociones de temporada, recordatorios de citas, control de gastos.
 
 ## Historial (lo más nuevo arriba)
+### 2026-12-10 (tercera sesión)
+- Danet preguntó cómo darle a Claude acceso a su computadora desde el teléfono.
+  Se le explicó: GitHub, la memoria, Gmail, Calendario y Drive ya funcionan desde el teléfono.
+  Para archivos de la computadora: abrir la app Claude de escritorio, activar Remote Control
+  (Ajustes, Claude Code, Remote Control), elegir una carpeta y dejar la computadora prendida.
+  Pendiente: que Danet lo active; todavía no hay carpetas conectadas.
 ### 2026-12-10 (segunda sesión)
 - Danet confirmó: cambió los enlaces en redes, revisó Bitly, le gusta la franja de "Agenda tu cita" y todo se ve bien.
 - Danet prefiere hablar en vez de escribir y escuchar en vez de leer. Se le explicó: micrófono del teclado
