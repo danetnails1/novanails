@@ -17,13 +17,16 @@ Nada de teléfonos de clientas, correos, contraseñas ni datos de pago.
   "3 cuidados para tus pies", "Borrador página Danet Lacase Nail Studio".
 
 ## Pendiente
-- [ ] Danet: revisar a dónde lleva bit.ly/danetlacase (¿a Vercel o a la copia vieja de claude.ai?).
-- [ ] Danet: cambiar el enlace en Instagram, Facebook, TikTok y WhatsApp Business por el de Vercel.
-- [ ] Danet: confirmar si le gusta cómo quedó la franja de "Agenda tu cita".
-- [ ] Idea: en celular, el botón redondo de música tapa un poquito el botón "Lista de espera" al abrir la página.
+- Nada urgente. Danet confirmó que todo lo anterior ya está hecho y funciona.
 - Ideas futuras: lista de precios, promociones de temporada, recordatorios de citas, control de gastos.
 
 ## Historial (lo más nuevo arriba)
+### 2026-12-10 (segunda sesión)
+- Danet confirmó: cambió los enlaces en redes, revisó Bitly, le gusta la franja de "Agenda tu cita" y todo se ve bien.
+- Danet prefiere hablar en vez de escribir y escuchar en vez de leer. Se le explicó: micrófono del teclado
+  para dictar, y la lectura en voz alta del celular para escuchar. Claude no puede mandar audio en estas sesiones.
+- Se le explicó cómo volver a esta sesión desde la app de Claude en su teléfono (sección Code),
+  y que cualquier sesión nueva con este repositorio lee MEMORIA.md, así no se pierde nada.
 ### 2026-12-10
 - Se creó `CLAUDE.md` con las preferencias de Danet y la guía del proyecto.
 - Se anotó que la página debe verse bien en computadora y en celular (antes en computadora se veía angosta, en el medio).
