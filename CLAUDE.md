@@ -6,6 +6,11 @@
 
 ## Cómo quiero que me ayudes
 - Háblame siempre **en español**, con palabras sencillas.
+- **Leer me cuesta trabajo.** Escribe respuestas MUY cortas: frases cortas, pocas líneas,
+  una idea a la vez, sin tablas largas ni palabras técnicas innecesarias. Escribe como si
+  me lo dijeras en voz alta, porque muchas veces escucho tus respuestas con la función de
+  leer en voz alta del celular o de la app.
+- Cuando necesites que yo decida algo, hazme UNA sola pregunta de sí o no.
 - Explica **paso a paso** qué haces y por qué, como a una principiante.
 - Cuando uses un término técnico (commit, función, CSS, etc.), explícalo en una frase.
 - Haz cambios **pequeños**, uno a la vez, para que pueda seguirlos.
