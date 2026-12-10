@@ -91,7 +91,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;text-wrap:balance;margin:0}
   -webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 0%,#000 72%,transparent 100%),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}
 .nail-banner .track{position:absolute;inset:0;background:url(img/banner-unas.jpg) repeat-x 0 0/1250px 250px;
   animation:nailDrift 60s linear infinite}
-.music-btn{position:fixed;z-index:15;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 18px);
+.music-btn{position:fixed;z-index:15;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 10px);
   width:52px;height:52px;border-radius:50%;border:1px solid rgba(230,207,138,.55);background:rgba(21,19,15,.72);color:var(--gold-soft);
   -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.5)}
 .music-btn svg{width:24px;height:24px}
@@ -197,9 +197,16 @@ footer{text-align:center;color:var(--muted);font-size:12px;letter-spacing:.12em;
 .grid img,.pair img,.dgrid img,.catitem img{filter:saturate(1.06) contrast(1.05) brightness(1.02)}
 .grid button,.pair figure button,.dgrid button{box-shadow:0 0 0 1px rgba(201,162,39,.28)}
 /* Botón de reservar siempre visible */
+/* Es una franja fija abajo con fondo propio, así no queda encima de otros botones.
+   Se esconde sola cuando en pantalla ya se ve otro botón de agendar (ver script "bookBar"). */
 body{padding-bottom:110px!important}
-.book-bar{position:fixed;z-index:14;left:max(16px,env(safe-area-inset-left,0px));right:calc(max(16px,env(safe-area-inset-right,0px)) + 64px);bottom:calc(env(safe-area-inset-bottom,0px) + 18px);max-width:420px;margin-inline:auto}
-.book-bar .btn{min-height:52px;padding:8px 16px 8px 8px}
+.book-bar{position:fixed;z-index:14;left:0;right:0;bottom:0;display:flex;justify-content:center;
+  padding:10px calc(max(16px,env(safe-area-inset-right,0px)) + 64px) calc(env(safe-area-inset-bottom,0px) + 10px) max(16px,env(safe-area-inset-left,0px));
+  background:rgba(11,10,8,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid var(--line);
+  box-shadow:0 -8px 24px rgba(0,0,0,.45);transition:transform .3s ease,opacity .3s ease}
+.book-bar.is-away{transform:translateY(110%);opacity:0;pointer-events:none}
+.book-bar .btn{width:100%;max-width:420px;min-height:52px;padding:8px 16px 8px 8px}
+@media (min-width:900px){.book-bar{padding-left:80px}}
 .book-bar .btn .ic{width:36px;height:36px}
 /* Ventana emergente de agendar */
 .bk-pop{position:fixed;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.72);padding:calc(env(safe-area-inset-top,0px) + 16px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 16px) max(16px,env(safe-area-inset-left,0px));animation:bkFade .3s ease}
@@ -716,6 +723,18 @@ body{padding-bottom:110px!important}
   }
   window.addEventListener('hashchange', show);
   show();
+
+  // bookBar: la franja de "Agenda tu cita" se esconde mientras otro botón de agendar ya se ve en pantalla
+  var bar = document.getElementById('bookBar');
+  if (bar && 'IntersectionObserver' in window) {
+    var visibles = new Set();
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) visibles.add(e.target); else visibles.delete(e.target); });
+      var otroVisible = Array.from(visibles).some(function(a){ return !a.closest('[hidden]'); });
+      bar.classList.toggle('is-away', otroVisible);
+    }, {rootMargin: '0px 0px -80px 0px'});
+    document.querySelectorAll('a[href="#citas"]').forEach(function(a){ if (!bar.contains(a)) io.observe(a); });
+  }
   document.querySelectorAll('.back').forEach(function(b){ b.addEventListener('click', function(){ location.hash = 'inicio'; }); });
 
   var lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('p'), cur = [], idx = 0;
