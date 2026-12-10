@@ -27,6 +27,8 @@ Nada de teléfonos de clientas, correos, contraseñas ni datos de pago.
   Para archivos de la computadora: abrir la app Claude de escritorio, activar Remote Control
   (Ajustes, Claude Code, Remote Control), elegir una carpeta y dejar la computadora prendida.
   Pendiente: que Danet lo active; todavía no hay carpetas conectadas.
+- Se revisó GitHub: los biles y la lista de clientas NO están ahí (bien). Siguen guardados en Claude, privados.
+  El único teléfono en la página es el del salón, que es público a propósito.
 ### 2026-12-10 (segunda sesión)
 - Danet confirmó: cambió los enlaces en redes, revisó Bitly, le gusta la franja de "Agenda tu cita" y todo se ve bien.
 - Danet prefiere hablar en vez de escribir y escuchar en vez de leer. Se le explicó: micrófono del teclado
