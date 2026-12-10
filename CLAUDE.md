@@ -28,8 +28,16 @@
 - Estilo de la página: fondo oscuro con detalles dorados. Colores en variables CSS
   (`--gold`, `--ink`, `--text`…), letras Cormorant Garamond (títulos) y Jost (texto).
   Mantener este estilo en todo lo nuevo.
-- La página debe verse bien en el celular primero (la mayoría de mis clientas la abren ahí)
-  y también en computadora.
+- **Muy importante: la página debe verse bien en celular Y en computadora.**
+  - Antes se veía en computadora como una columna angosta en el medio, con todo el espacio
+    de los lados vacío. Eso NO debe volver a pasar.
+  - En computadora (pantallas de 900px o más) el contenido usa el ancho de la pantalla
+    (hasta 1120px): galerías en 4–5 columnas, botones del menú en varias columnas, tarjetas lado a lado.
+    Estas reglas están en `index.html`, en `@media (min-width:900px)` y `@media (min-width:1200px)`.
+  - Todo lo nuevo que agreguemos (secciones, galerías, botones) debe tener también su versión
+    para computadora dentro de esos bloques `@media`.
+  - Después de cada cambio visual, revisar con capturas en celular (390px de ancho) y en
+    computadora (1440px de ancho), y mostrarme cómo quedó.
 - Es un repositorio **público**: nunca guardar aquí contraseñas, claves, ni datos privados de clientas
   (teléfonos, direcciones, etc.).
 
