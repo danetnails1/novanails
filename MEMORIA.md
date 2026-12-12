@@ -21,6 +21,10 @@ Nada de teléfonos de clientas, correos, contraseñas ni datos de pago.
 - Ideas futuras: lista de precios, promociones de temporada, recordatorios de citas, control de gastos.
 
 ## Historial (lo más nuevo arriba)
+### 2026-12-11
+- Se agregó una foto navideña nueva a la galería de Invierno (`img/inv-19.jpg`, francés rojo con dorado,
+  estrellas y piedras). Va de primera. Invierno ya tiene 19 fotos. Publicado en la página real.
+- También se le escribió a Danet un texto (caption) para Facebook sobre ese set navideño.
 ### 2026-12-10 (tercera sesión)
 - Danet preguntó cómo darle a Claude acceso a su computadora desde el teléfono.
   Se le explicó: GitHub, la memoria, Gmail, Calendario y Drive ya funcionan desde el teléfono.
