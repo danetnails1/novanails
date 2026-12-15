@@ -21,6 +21,10 @@ Nada de teléfonos de clientas, correos, contraseñas ni datos de pago.
 - Ideas futuras: lista de precios, promociones de temporada, recordatorios de citas, control de gastos.
 
 ## Historial (lo más nuevo arriba)
+### 2026-12-14
+- Se agregaron 2 fotos navideñas: manos rojo brillante con árbol de piedras doradas y esfera de copos
+  (`img/inv-20.jpg` y `img/mani-15.jpg`) y pies rojo con brillo (`img/inv-21.jpg` y `img/pedi-13.jpg`).
+  Van de primeras en Invierno (ya tiene 21 fotos) y en la Galería de mis trabajos (Manicura y Pedicura). Publicado en la página real.
 ### 2026-12-11
 - Se agregó una foto navideña nueva a la galería de Invierno (`img/inv-19.jpg`, francés rojo con dorado,
   estrellas y piedras). Va de primera. Invierno ya tiene 19 fotos. Publicado en la página real.
