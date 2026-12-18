@@ -22,6 +22,8 @@ Nada de teléfonos de clientas, correos, contraseñas ni datos de pago.
 
 ## Historial (lo más nuevo arriba)
 ### 2026-12-17
+- Se agregaron 2 fotos a la Galería de mis trabajos (Manicura), de primeras: francés rojo con brillo y
+  líneas doradas (`img/mani-17.jpg`) y almendra rojo con brillo (`img/mani-18.jpg`). Manicura ya tiene 18 fotos. Publicado.
 - Se agregó una foto navideña: rojas con renos, copos de nieve, árbol y brillo dorado
   (`img/inv-22.jpg` y `img/mani-16.jpg`). Va de primera en Invierno (ya tiene 22 fotos) y en
   la Galería de mis trabajos (Manicura). Publicado en la página real.
