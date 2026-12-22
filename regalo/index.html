@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<base href="/regalo/">
+<meta name="robots" content="noindex">
+<meta name="description" content="Tócalo y ábrelo con volumen. Con mucho cariño, Danet Lacase.">
+<meta property="og:type" content="website"><meta property="og:title" content="Tengo un regalo para ti"><meta property="og:description" content="Tócalo y ábrelo con volumen. Con mucho cariño, Danet Lacase."><meta property="og:url" content="https://novanails-lyart.vercel.app/regalo/"><meta property="og:image" content="https://novanails-lyart.vercel.app/regalo/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<title>Un regalo para ti</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500;1,6..96,600&family=Jost:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--red:#8e0d1b;--pine:#10291f;--gold:#e3bf6c;--soft:#f7e6b8;--paper:#fbf6ec;--ink:#2a1412;--d:"Bodoni Moda",Didot,"Times New Roman",serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--pine);color:var(--ink);font:400 18px/1.6 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:var(--d);font-weight:500;line-height:1;margin:0;text-wrap:balance}
+img{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#stage{position:relative;height:100vh;height:100svh;min-height:580px;overflow:hidden;background:var(--pine);color:#fff}
+#stage::before{content:"";position:absolute;inset:-3%;background:url(arbol.jpg) 50% 30%/cover}
+#stage::after{content:"";position:absolute;inset:0;background:linear-gradient(#0610 0,#06100c99 0,#06100c22 34%,#06100c33 60%,#06100cd9)}
+#sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:6}
+.say{position:absolute;z-index:2;left:0;right:0;top:max(3.2svh,18px);text-align:center;padding:0 18px;transition:opacity .4s}
+.mast{font:700 clamp(46px,14.6vw,116px)/.95 var(--d);letter-spacing:-.02em;white-space:nowrap;margin:0;color:#fff}
+.ed{display:flex;justify-content:space-between;max-width:660px;margin:12px auto 0;padding:7px 2px;border-block:1px solid #fff9;font-size:15px;line-height:1.3}
+.say h1{font-style:italic;font-weight:600;font-size:clamp(36px,10.4vw,64px);color:var(--soft);margin-top:3.2svh;text-shadow:0 2px 16px #000a}
+#box{position:absolute;z-index:3;left:50%;bottom:9.5%;width:min(88vw,49svh,460px);transform:translateX(-50%);padding:0;border:0;background:none;cursor:pointer;transition:bottom 1s cubic-bezier(.3,.8,.3,1),transform 1s cubic-bezier(.3,.8,.3,1);transform-origin:50% 100%}
+#box::before{content:"";position:absolute;left:0;right:0;bottom:-5%;height:20%;background:radial-gradient(50% 50%,#000d,#0000);z-index:-1}
+#box:focus-visible{outline:3px solid var(--soft);outline-offset:8px;border-radius:8px}
+#box img{width:100%;height:auto}
+#lid{position:absolute;inset:0;z-index:2;transition:transform 1.2s cubic-bezier(.25,.8,.3,1),opacity .5s .75s}
+#glow{position:absolute;z-index:1;left:-40%;right:-40%;bottom:52%;height:150%;background:radial-gradient(40% 72% at 50% 76%,#ffe7a6d9,#ffd67a4d 32%,#0000 100%);-webkit-mask-image:linear-gradient(#000 74%,#0000 92%);mask-image:linear-gradient(#000 74%,#0000 92%);opacity:0;transition:opacity .9s;pointer-events:none}
+.closed #box{animation:wig 2.8s infinite}
+@keyframes wig{0%,72%,100%{rotate:0deg}76%,84%,92%{rotate:-1.8deg}80%,88%{rotate:1.8deg}}
+.tap{position:absolute;z-index:3;left:0;right:0;bottom:3%;text-align:center;font-weight:500;color:var(--soft);transition:opacity .4s;margin:0}
+.pic{position:absolute;z-index:4;left:50%;top:50%;width:var(--w);aspect-ratio:4/5;margin:0;background:#fffdf8;padding:5px;box-shadow:0 12px 28px #000a;opacity:0;pointer-events:none}
+.pic img{width:100%;height:100%;object-fit:cover}
+.open .pic{animation:fly 1.5s var(--d1) cubic-bezier(.16,.9,.3,1) both}
+@keyframes fly{0%{opacity:0;transform:translate(-50%,-50%) translate(0,16svh) scale(.1)}12%{opacity:1}55%{transform:translate(-50%,-50%) translate(calc(var(--x)*.8),calc(var(--y) - 7svh)) rotate(calc(var(--r)*-1.4)) scale(1.08)}100%{opacity:1;transform:translate(-50%,-50%) translate(var(--x),var(--y)) rotate(var(--r)) scale(1)}}
+.open #lid{transform:translate(75%,-120%) rotate(58deg);opacity:0}
+.open #glow{opacity:1}
+.open #box{cursor:default;bottom:11.5%;transform:translateX(-50%) scale(.7)}
+.open .say,.open .tap{opacity:0}
+#more{position:absolute;z-index:7;left:50%;bottom:3%;transform:translateX(-50%);white-space:nowrap;min-height:50px;padding:0 28px;border:0;background:var(--gold);color:#2a0a0c;font:500 18px Jost,sans-serif;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .6s 2.4s,visibility 0s 2.4s}
+.open #more{opacity:1;visibility:visible}
+#snd{position:fixed;z-index:9;right:12px;top:12px;min-height:44px;padding:0 15px;border:1px solid var(--gold);background:#0c1c15e6;color:var(--soft);font:500 15px Jost,sans-serif;cursor:pointer}
+#more:focus-visible,#snd:focus-visible{outline:3px solid #fff;outline-offset:3px}
+[hidden]{display:none!important}
+</style>
+<button id="snd" type="button" hidden>Quitar música</button>
+<section id="stage" class="closed">
+  <div class="say">
+    <p class="mast">Danet Lacase</p>
+    <div class="ed"><span>Edición de Navidad</span><span>Diciembre 2026</span></div>
+    <h1>Tengo un regalo para ti</h1>
+  </div>
+  <button id="box" type="button" aria-label="Abrir el regalo"><img src="base.webp" alt=""><span id="glow"></span><img id="lid" src="tapa.webp" alt=""></button>
+  <p class="tap">Toca la caja para abrirla</p>
+  <button id="more" type="button">Lee mi mensaje</button>
+  <canvas id="sky"></canvas>
+</section>
+
+<style>
+#carta{background:var(--paper)}
+#carta>div{max-width:1120px;margin:auto;display:grid;align-items:stretch}
+#carta figure{margin:0}#carta figure img{width:100%;height:100%;max-height:74svh;object-fit:cover}
+.txt{padding:44px 24px 64px;max-width:620px;margin:auto}
+.txt h2{font-size:clamp(46px,13vw,76px);color:var(--red);margin-bottom:26px}
+.txt p{margin:0 0 18px;font-size:20px}
+.txt .drop::first-letter{font:700 74px/.78 var(--d);float:left;color:var(--red);padding:7px 10px 0 0}
+.txt .bless{font:italic 500 27px/1.34 var(--d);color:var(--red);margin:30px 0;padding:22px 0;border-block:1px solid #8e0d1b66}
+.txt .sig{font:italic 500 42px/1 var(--d);color:var(--red);margin:4px 0 0}
+@media(min-width:860px){#carta>div{grid-template-columns:1fr 1fr}#carta figure img{max-height:none}}
+</style>
+<section id="carta" hidden><div>
+  <figure><img src="/img/inv-19.jpg" alt="Francés rojo navideño con líneas doradas y estrellas"></figure>
+  <div class="txt">
+  <h2>Gracias por este 2026</h2>
+  <p class="drop">Mi niña preciosa, gracias por confiarme tus manos y tus pies. Gracias por cada cita, cada risa y cada conversación.</p>
+  <p>Todos estos diseños existen gracias a clientas como tú.</p>
+  <p class="bless">Que en el nombre de Jesús tu hogar se llene de paz, salud y alegría, y que el 2027 te traiga cosas hermosas.</p>
+  <p>¡Felices fiestas y un año nuevo hermoso!</p>
+  <p style="margin-bottom:0">Con todo mi cariño,</p>
+  <p class="sig">Danet Lacase</p>
+  </div>
+</div></section>
+
+<style>
+.rev{padding:60px 0 64px;color:#fff}.rev>*{max-width:1120px;margin-inline:auto}
+#manos{background:var(--red)}#pies{background:var(--pine)}
+.rev h2{font-weight:700;font-size:clamp(92px,31vw,250px);line-height:.8;letter-spacing:-.03em;padding:0 12px;color:var(--soft)}
+.rev>p{padding:0 18px;margin-block:20px 26px;font-size:20px}
+.pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0 8px}
+.pg figure{margin:0;aspect-ratio:3/4}.pg .l{grid-column:span 2;aspect-ratio:4/3}
+.pg img{width:100%;height:100%;object-fit:cover}
+@media(min-width:860px){.pg{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.pg figure,.pg .l{aspect-ratio:auto;height:370px}}
+#fin{background:var(--paper);text-align:center;padding:60px 24px 70px}
+#fin h2{font-style:italic;font-size:clamp(42px,12vw,74px);color:var(--red)}
+#fin p{margin:16px 0 0}
+</style>
+<section class="rev" id="manos" hidden><h2>Manos</h2><p>Los diseños que hicimos juntas para estas fiestas.</p><div class="pg"></div></section>
+<section class="rev" id="pies" hidden><h2>Pies</h2><p>Porque unos pies lindos también son parte de la fiesta.</p><div class="pg"></div></section>
+<section id="fin" hidden><h2>¡Feliz 2027!</h2><p>Nos vemos muy pronto.</p></section>
+<audio id="mus" src="fiesta.mp3" loop preload="auto"></audio>
+<script>
+{
+const $=i=>document.getElementById(i),stage=$('stage');
+// archivo, descripción, l = foto acostada (ocupa todo el ancho)
+const fotos={manos:[['mani-16','Uñas navideñas rojas con renos y brillo dorado','l'],['mani-02','Rojo cromado con copos de nieve'],['mani-17','Francés rojo con brillo y líneas doradas'],['mani-21','Francés rojo y blanco a cuadros con lazos','l'],['mani-15','Rojo con árbol de piedras doradas','l'],['mani-18','Almendra rojo con brillo'],['inv-03','Plata cromada con láminas doradas y verdes'],['mani-20','Francés blanco con líneas rojas','l'],['mani-01','Rojo cromado con hojas de acebo','l'],['inv-18','Roja y negra con brillo dorado','l']],
+pies:[['pedi-05','Pedicura morada ojo de gato','l'],['pedi-13','Pedicura rojo navideño con brillo'],['pedi-03','Pedicura rojo vino'],['pedi-09','Pedicura francesa azul con corazones','l'],['pedi-11','Pedicura nude con flor dorada'],['pedi-08','Pedicura nude con hoja de oro y azul'],['pedi-04','Pedicura fucsia efecto gelatina'],['pedi-06','Pedicura francesa clásica']]};
+for(const k in fotos)$(k).querySelector('.pg').innerHTML=fotos[k].map(([f,a,l])=>`<figure class="${l||''}"><img src="/img/${f}.jpg" alt="${a}"></figure>`).join('');
+const burst=[['mani-18',-.62,-33,-9],['pedi-05',.64,-32,8],['mani-02',0,-32,2],['pedi-03',-.66,-11,7],['mani-17',.66,-10,-7],['inv-19',-.02,-10,-3],['mani-16',-.36,-22,5],['mani-21',.36,-21,-5],['pedi-13',-.4,0,-6],['mani-15',.38,1,6]];
+const make=()=>{const W=stage.clientWidth,H=stage.clientHeight,w=Math.min(W*.35,H*.2,210),span=Math.min(W/2-w*.36,w*1.75);
+ burst.forEach(([f,x,y,r],i)=>{let p=$('p'+i);if(!p){p=document.createElement('figure');p.className='pic';p.id='p'+i;p.innerHTML=`<img src="/img/${f}.jpg" alt="">`;stage.append(p)}
+ p.style.cssText=`--w:${w}px;--x:${x/.66*span}px;--y:${y}svh;--r:${r}deg;--d1:${.35+i*.14}s`})};
+make();addEventListener('resize',make);
+const c=$('sky'),x=c.getContext('2d'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let P=[],raf=0;
+const fit=()=>{c.width=stage.clientWidth;c.height=stage.clientHeight};fit();addEventListener('resize',fit);
+const cols=['#f6e2a2','#e3bf6c','#ffffff','#d3202f'],rnd=Math.random;
+const add=(n,b)=>{for(let i=0;i<n;i++)P.push(b?{x:c.width/2,y:c.height*.62,vx:(rnd()-.5)*12,vy:-6-rnd()*13,s:3+rnd()*5,a:rnd()*6,k:cols[i%4],g:.2}:{x:rnd()*c.width,y:rnd()*c.height,vx:0,vy:.4+rnd()*.9,s:.8+rnd()*2.6,a:rnd()*6,l:1,g:0})};
+const draw=()=>{x.clearRect(0,0,c.width,c.height);P=P.filter(p=>p.l||p.y<c.height+20);
+ for(const p of P){p.a+=p.l?.015:.09;p.vy=Math.min(p.vy+p.g,p.g?3.2:9);p.x+=p.vx+(p.l?Math.sin(p.a)*.4:0);p.y+=p.vy;p.vx*=.985;if(p.l){if(p.y>c.height)p.y=-5;x.globalAlpha=.75;x.fillStyle='#fff';x.beginPath();x.arc(p.x,p.y,p.s,0,7);x.fill()}else{x.globalAlpha=1;x.fillStyle=p.k;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillRect(-p.s/2,-p.s,p.s,p.s*2*Math.abs(Math.cos(p.a)));x.restore()}}
+ raf=requestAnimationFrame(draw)};
+if(!calm){add(70);new IntersectionObserver(e=>{cancelAnimationFrame(raf);if(e[0].isIntersecting)draw()}).observe(stage)}
+const mus=$('mus'),snd=$('snd');mus.volume=.6;
+const label=()=>snd.textContent=mus.paused?'Poner música':'Quitar música';
+$('box').addEventListener('click',()=>{if(stage.className=='open')return;stage.className='open';for(const i of['carta','manos','pies','fin','snd'])$(i).hidden=false;
+ if(!calm){setTimeout(()=>add(150,1),250);setTimeout(()=>add(100,1),1100)}
+ mus.play().then(label,label)});
+snd.addEventListener('click',()=>{mus.paused?mus.play().then(label,label):(mus.pause(),label())});
+$('more').addEventListener('click',()=>$('carta').scrollIntoView({behavior:calm?'auto':'smooth'}));
+}
+</script>
+</body>
+</html>

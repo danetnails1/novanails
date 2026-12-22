@@ -21,6 +21,10 @@ Nada de teléfonos de clientas, correos, contraseñas ni datos de pago.
 - Ideas futuras: lista de precios, promociones de temporada, recordatorios de citas, control de gastos.
 
 ## Historial (lo más nuevo arriba)
+### 2026-12-22
+- Se publicó la felicitación de fin de año "Un regalo para ti" en `regalo/` (https://novanails-lyart.vercel.app/regalo/):
+  caja que se abre, fotos de manos y pies, carta de Danet y música de fiesta. No está en el menú de la página;
+  se comparte por enlace el 31 de diciembre. Las fotos salen de `img/`.
 ### 2026-12-21
 - Se agregaron 8 fotos a la Galería de mis trabajos (Manicura), de primeras: 5 de personajes animados
   (`img/mani-22.jpg` a `img/mani-26.jpg`), negra con dorado (`mani-19`), blanca con líneas rojas (`mani-20`)
