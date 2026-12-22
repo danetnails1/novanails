@@ -21,6 +21,10 @@ Nada de teléfonos de clientas, correos, contraseñas ni datos de pago.
 - Ideas futuras: lista de precios, promociones de temporada, recordatorios de citas, control de gastos.
 
 ## Historial (lo más nuevo arriba)
+### 2026-12-21
+- Se agregaron 8 fotos a la Galería de mis trabajos (Manicura), de primeras: 5 de personajes animados
+  (`img/mani-22.jpg` a `img/mani-26.jpg`), negra con dorado (`mani-19`), blanca con líneas rojas (`mani-20`)
+  y cuadros rojos con lazos (`mani-21`). Manicura ya tiene 26 fotos. Publicado en la página real.
 ### 2026-12-17
 - Se agregaron 2 fotos a la Galería de mis trabajos (Manicura), de primeras: francés rojo con brillo y
   líneas doradas (`img/mani-17.jpg`) y almendra rojo con brillo (`img/mani-18.jpg`). Manicura ya tiene 18 fotos. Publicado.
