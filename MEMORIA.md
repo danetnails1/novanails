@@ -21,6 +21,10 @@ Nada de teléfonos de clientas, correos, contraseñas ni datos de pago.
 - Ideas futuras: lista de precios, promociones de temporada, recordatorios de citas, control de gastos.
 
 ## Historial (lo más nuevo arriba)
+### 2026-12-25
+- Danet aprobó la versión corta de la felicitación `regalo/`: sin secciones de Manos y Pies, letra más legible
+  (Playfair Display y Lora), "Tu manicurista Estelar" resaltado y 26 fotos suyas que se turnan al abrir la caja
+  (ahora están dentro de `regalo/`). La imagen del correo (`portada.jpg`) lleva la misma letra. El enlace no cambió.
 ### 2026-12-22
 - Se publicó la felicitación de fin de año "Un regalo para ti" en `regalo/` (https://novanails-lyart.vercel.app/regalo/):
   caja que se abre, fotos de manos y pies, carta de Danet y música de fiesta. No está en el menú de la página;
